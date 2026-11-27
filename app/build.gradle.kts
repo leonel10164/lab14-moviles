@@ -7,6 +7,11 @@ android {
     namespace = "com.example.lab14moviles"
     compileSdk = 35
 
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
     defaultConfig {
         applicationId = "com.example.lab14moviles"
         minSdk = 26
