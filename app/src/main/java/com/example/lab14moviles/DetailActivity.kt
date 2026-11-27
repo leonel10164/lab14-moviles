@@ -11,10 +11,11 @@ import androidx.compose.material3.Text
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 
-class DetailActivity : ComponentActivity() {
+abstract class SectionActivity : ComponentActivity() {
+    abstract val section: String
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val section = intent.getStringExtra(EXTRA_SECTION) ?: "Detalle"
         setContent {
             MaterialTheme {
                 Column(Modifier.fillMaxSize(), Arrangement.Center, Alignment.CenterHorizontally) {
@@ -25,7 +26,7 @@ class DetailActivity : ComponentActivity() {
         }
     }
 
-    companion object {
-        const val EXTRA_SECTION = "section"
-    }
 }
+
+class ScheduleActivity : SectionActivity() { override val section = "Mi horario" }
+class TasksActivity : SectionActivity() { override val section = "Mis tareas" }
