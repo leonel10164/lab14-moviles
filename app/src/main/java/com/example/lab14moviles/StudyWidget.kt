@@ -2,6 +2,7 @@ package com.example.lab14moviles
 
 import android.content.Context
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
 import androidx.glance.Button
 import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
@@ -32,7 +33,7 @@ class StudyWidgetContent : GlanceAppWidget() {
     private fun StudyContent() {
         Column(
             modifier = GlanceModifier.fillMaxSize()
-                .background(ColorProvider(0xFFEAF1FF))
+                .background(ColorProvider(Color(0xFFEAF1FF)))
                 .padding(12.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalAlignment = Alignment.Start
